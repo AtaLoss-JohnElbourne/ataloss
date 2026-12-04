@@ -22005,6 +22005,62 @@ window.sectionData['regional'] = [
     "body": "<div class=\"sqs-layout sqs-grid-12 columns-12\" data-layout-label=\"Post Body\" data-type=\"item\" id=\"item-67d1c45122796e0201264243\"><div class=\"row sqs-row\"><div class=\"col sqs-col-12 span-12\"><div class=\"sqs-block website-component-block sqs-block-website-component sqs-block-html html-block\" data-block-css=\"[&quot;https://definitions.sqspcdn.com/website-component-definition/static-assets/website.components.html/348cf259-e42f-4d70-886e-1f23448190c4_1086/website.components.html.styles.css&quot;]\" data-block-scripts=\"[&quot;https://definitions.sqspcdn.com/website-component-definition/static-assets/website.components.html/348cf259-e42f-4d70-886e-1f23448190c4_1086/website.components.html.visitor.js&quot;]\" data-block-type=\"1337\" data-definition-name=\"website.components.html\" data-sqsp-block=\"text\" data-website-component-id=\"67d1c45122796e0201264244\" id=\"block-67d1c45122796e0201264244\"><div class=\"sqs-block-content\"><div class=\"sqs-text-block-container\">\n  \n  <div class=\"sqs-html-content\" data-sqsp-text-block-content=\"\"><p class=\"\" style=\"white-space:pre-wrap;\">Chelmsford Counselling are committed to offering professional, affordable counselling to those in need and unable to pay the full fee. They are bound by the BACP Ethical Framework for the Counselling Professions, which ensures client confidentiality is preserved and individual autonomy respected.</p><p class=\"\" style=\"white-space:pre-wrap;\">They also provide counselling training.</p><p class=\"\" style=\"white-space:pre-wrap;\"><strong>CONTACT:</strong></p><p class=\"\" style=\"white-space:pre-wrap;\">Official Website: <a href=\"http://www.chelmsfordcounselling.org.uk\" target=\"_blank\">Chelmsford Counselling Foundation (Counselling/Counselling Training)</a>  </p><p class=\"\" style=\"white-space:pre-wrap;\">Email: <a href=\"mailto:admin@chelmsfordcounselling.org.uk?\" target=\"_blank\">admin@chelmsfordcounselling.org.uk</a></p><p class=\"\" style=\"white-space:pre-wrap;\">Telephone: <a href=\"tel:01245284890\" target=\"_blank\">01245 284890</a></p><p class=\"\" data-rte-preserve-empty=\"true\" style=\"white-space:pre-wrap;\"></p><p class=\"\" style=\"white-space:pre-wrap;\">42 Cedar Avenue</p><p class=\"\" style=\"white-space:pre-wrap;\">Chelsmford</p><p class=\"\" style=\"white-space:pre-wrap;\">Essex</p><p class=\"\" style=\"white-space:pre-wrap;\">CM1 2QH</p></div>\n\n\n  \n<style id=\"container-styles\">#block-67d1c45122796e0201264244 {\n    \n    --stroke-style: none;--stroke-thickness: 6px;\n    \n      \n      \n      \n    \n\n\n\n  }\n\n  #block-67d1c45122796e0201264244 .sqs-html-content {\n    \n    --tweak-text-block-padding: 6% 6% 6% 6%;\n  --tweak-text-block-padding: initial;\n}\n\n  #block-67d1c45122796e0201264244 {\n      mix-blend-mode: var(--tweak-text-block-blend\n  );\n      border-radius: var(--tweak-text-block-radius);\n  }\n\n  \n  \n#block-67d1c45122796e0201264244 {\n      --tweak-text-block-radius: 0px 0px 0px 0px;\n    }\n\n\n  \n  \n\n  #block-67d1c45122796e0201264244 {\n    }\n\n</style>\n\n<style id=\"override-container-styles\">\n    @media screen and (max-width: 767px) {\n          \n            \n\n#block-67d1c45122796e0201264244 {\n            \n            }\n        }\n    \n  \n    @media screen and (max-width: 767px) {\n          #block-67d1c45122796e0201264244 .sqs-html-content {\n            \n            }\n        }\n    \n  @media screen and (max-width: 767px) {\n          \n          \n\n          \n          \n          \n        }</style>\n<style class=\"transform-overrides-vars\">\n  \n</style>\n\n\n\n\n</div>\n</div></div></div></div></div>"
   },
   {
+    "id": "6b12b01f87a0457a0a80412e",
+    "fullUrl": "https://www.ataloss.org/more-info/bereavement-services/chi-chat-ladies-chichester-support-group",
+    "title": "Chi-Chat Ladies (Chichester Support Group)",
+    "excerpt": "",
+    "featured": false,
+    "publishOn": 1796388356862,
+    "updatedOn": 1796388357017,
+    "catWho": [
+      "Adult child",
+      "Baby",
+      "Baby at birth",
+      "Child",
+      "Friend/colleague",
+      "Grandchild",
+      "Grandparent",
+      "Other significant person",
+      "Parent"
+    ],
+    "catCDeath": [
+      "Miscarriage",
+      "Accident",
+      "Pregnancy termination/Fetal Anomaly",
+      "Sudden Unexplained Death (SIDS SUDI, SUDC)",
+      "Hereditary or congenital disease",
+      "Cancer",
+      "Heart disease/heart attack",
+      "Negligence or neglect",
+      "Neurological",
+      "Illness",
+      "Covid 19",
+      "Old age",
+      "Medical complications",
+      "Suicide",
+      "Military action",
+      "Violence/murder",
+      "Missing person"
+    ],
+    "catAgePerson": [
+      "18-30",
+      "30-50",
+      "50-65",
+      "65+"
+    ],
+    "catLocation": [
+      "East Sussex Brighton & Hove",
+      "Hampshire",
+      "West Sussex"
+    ],
+    "catType": [
+      "Peer Support",
+      "Other Support"
+    ],
+    "salesforceId": "a01Q400000qYuwH",
+    "body": "<div class=\"sqs-layout sqs-grid-12 columns-12\" data-layout-label=\"Post Body\" data-type=\"item\" id=\"item-6b12b01f87a0457a0a80412e\"><div class=\"row sqs-row\"><div class=\"col sqs-col-12 span-12\"><div class=\"sqs-block website-component-block sqs-block-website-component sqs-block-html html-block\" data-block-css=\"[&quot;https://definitions.sqspcdn.com/website-component-definition/static-assets/website.components.html/348cf259-e42f-4d70-886e-1f23448190c4_1086/website.components.html.styles.css&quot;]\" data-block-scripts=\"[&quot;https://definitions.sqspcdn.com/website-component-definition/static-assets/website.components.html/348cf259-e42f-4d70-886e-1f23448190c4_1086/website.components.html.visitor.js&quot;]\" data-block-type=\"1337\" data-definition-name=\"website.components.html\" data-sqsp-block=\"text\" data-website-component-id=\"e8cc45ecc56d5a932c9c\" id=\"block-e8cc45ecc56d5a932c9c\"><div class=\"sqs-block-content\"><div class=\"sqs-text-block-container\">\n  \n  <div class=\"sqs-html-content\" data-sqsp-text-block-content=\"\"><p style=\"white-space:pre-wrap;\" data-rte-preserve-empty=\"true\">Chi-Chat Ladies is a free, welcoming peer support community for women in Chichester and the surrounding area who are navigating grief, loss, bereavement, trauma, chronic pain, invisible illness, heartache and difficult life changes.<br><br>Founded by Katy Parker, a Mental Health Coach, Grief Educator and Grief &amp; Loss Coach, the group offers a safe and understanding space for women to talk, listen, connect and feel less alone.<br><br>You don't have to have the right words, explain everything or pretend you're okay. Whether your loss is recent or long ago, visible or invisible, you are welcome.<br><strong><br>What we offer:</strong><br><br>Monthly support meetings: Two in-person meetings each month, one in the morning and one in the evening. The morning meeting takes place on the first Thursday of each month. The date of the evening meeting is chosen through a monthly member poll.<br><br>Online support: An online option may also be arranged for the evening meeting, subject to interest.<br><br>Writing group: Held on the second Tuesday afternoon of each month. No writing experience is needed; it is an opportunity to reflect, express thoughts and feelings, and connect with others.<br><br>Free workshops: A series of free workshops exploring grief, loss and life-changing experiences, offering opportunities for reflection, learning and gentle discussion.<br><br>Chi-Chat Ladies is a peer support community rather than a counselling or therapy service. It is built around understanding, shared experiences and the reassurance that nobody has to navigate difficult times entirely alone.<br><br>Location: Chichester, West Sussex <br><br>Cost: Free<br><br>Join us on Facebook: <a target=\"_blank\" href=\"https://www.facebook.com/groups/chichatladies\">Chi-Chat Ladies (Chichester Support Group)</a></p><p style=\"white-space:pre-wrap;\" data-rte-preserve-empty=\"true\">Email: <a href=\"mailto:katy@katyparker.co.uk\">katy@katyparker.co.uk</a></p></div>\n\n\n  \n<style id=\"container-styles\">#block-e8cc45ecc56d5a932c9c {\n    \n    --stroke-style: none;--stroke-thickness: 2px;\n    \n      --tweak-text-block-stroke-color: hsla(var(--black-hsl), 1)\n;\n      \n      \n      \n    \n\n\n\n  }\n\n  #block-e8cc45ecc56d5a932c9c .sqs-html-content {\n    \n    --tweak-text-block-padding: 6% 6% 6% 6%;\n  --tweak-text-block-padding: initial;\n}\n\n  #block-e8cc45ecc56d5a932c9c {\n      mix-blend-mode: var(--tweak-text-block-blend\n  );\n      border-radius: var(--tweak-text-block-radius);\n  }\n\n  \n  \n#block-e8cc45ecc56d5a932c9c {\n      --tweak-text-block-radius: 0px 0px 0px 0px;\n    }\n\n\n  \n  #block-e8cc45ecc56d5a932c9c {\n      --tweak-text-block-blend\n  : normal;\n    }\n  \n\n  #block-e8cc45ecc56d5a932c9c {\n    --blur-value: blur(15px);}\n\n</style>\n\n<style id=\"override-container-styles\">\n    @media screen and (max-width: 767px) {\n          \n            \n\n#block-e8cc45ecc56d5a932c9c {\n            \n            }\n        }\n    \n  \n    @media screen and (max-width: 767px) {\n          #block-e8cc45ecc56d5a932c9c .sqs-html-content {\n            \n            }\n        }\n    \n  @media screen and (max-width: 767px) {\n          \n          \n\n          \n          \n          \n        }</style>\n<style class=\"transform-vars\">\n    #block-e8cc45ecc56d5a932c9c {\n      --opacity: 100%;\n      --translate-x: 0px;\n      --translate-y: 0px;\n      --rotation: 0deg;\n      --scale-x: 100%;\n      --scale-y: 100%;\n      --skew-x: 0deg;\n      --skew-y: 0deg;\n      --origin-x: 50%;\n      --origin-y: 50%;\n      --block-transform: none;\n\n      opacity: var(--opacity, 1);\n      transform: var(--block-transform);\n      transform-origin: var(--origin-x) var(--origin-y);\n    }\n  </style><style class=\"transform-overrides-vars\">\n  \n</style>\n\n\n\n\n</div>\n</div></div></div></div></div>"
+  },
+  {
     "id": "67d1c45222796e0201264269",
     "fullUrl": "https://www.ataloss.org/more-info/bereavement-services/chichester-counselling-services",
     "title": "Chichester Counselling Services",
